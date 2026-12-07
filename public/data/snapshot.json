@@ -133,7 +133,7 @@
       "source": "GDELT DOC"
     },
     {
-      "observations": 398,
+      "observations": 397,
       "ok": true,
       "series": "DFF",
       "source": "FRED"
@@ -163,7 +163,7 @@
       "source": "FRED"
     }
   ],
-  "generated_at_utc": "2026-12-06T21:44:23Z",
+  "generated_at_utc": "2026-12-07T03:14:54Z",
   "model_name": "market_horizon_radar_live_only_v2",
   "narrative": {
     "english": [
@@ -261,7 +261,7 @@
         "latest": 0.22,
         "series_id": "T10Y2Y"
       },
-      "observed_at_utc": "2026-12-06T21:44:23Z",
+      "observed_at_utc": "2026-12-07T03:14:54Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
@@ -287,7 +287,7 @@
         "latest": 3.89,
         "series_id": "DFF"
       },
-      "observed_at_utc": "2026-12-06T21:44:23Z",
+      "observed_at_utc": "2026-12-07T03:14:54Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
@@ -315,7 +315,7 @@
         "latest": 5.08,
         "series_id": "DGS10"
       },
-      "observed_at_utc": "2026-12-06T21:44:23Z",
+      "observed_at_utc": "2026-12-07T03:14:54Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
@@ -341,7 +341,7 @@
         "latest": 3.48,
         "series_id": "BAMLH0A0HYM2"
       },
-      "observed_at_utc": "2026-12-06T21:44:23Z",
+      "observed_at_utc": "2026-12-07T03:14:54Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
@@ -369,7 +369,7 @@
         "latest": -0.407,
         "series_id": "NFCI"
       },
-      "observed_at_utc": "2026-12-06T21:44:23Z",
+      "observed_at_utc": "2026-12-07T03:14:54Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
