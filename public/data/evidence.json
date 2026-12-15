@@ -17,7 +17,7 @@
       "latest": 0.14,
       "series_id": "T10Y2Y"
     },
-    "observed_at_utc": "2026-12-14T22:14:27Z",
+    "observed_at_utc": "2026-12-15T16:37:31Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
@@ -43,7 +43,7 @@
       "latest": 4.14,
       "series_id": "DFF"
     },
-    "observed_at_utc": "2026-12-14T22:14:27Z",
+    "observed_at_utc": "2026-12-15T16:37:31Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
@@ -71,7 +71,7 @@
       "latest": 4.88,
       "series_id": "DGS10"
     },
-    "observed_at_utc": "2026-12-14T22:14:27Z",
+    "observed_at_utc": "2026-12-15T16:37:31Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
@@ -99,7 +99,7 @@
       "latest": 3.8,
       "series_id": "BAMLH0A0HYM2"
     },
-    "observed_at_utc": "2026-12-14T22:14:27Z",
+    "observed_at_utc": "2026-12-15T16:37:31Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
@@ -127,7 +127,7 @@
       "latest": -0.422,
       "series_id": "NFCI"
     },
-    "observed_at_utc": "2026-12-14T22:14:27Z",
+    "observed_at_utc": "2026-12-15T16:37:31Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
