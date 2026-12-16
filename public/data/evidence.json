@@ -19,13 +19,41 @@
       "latest": 0.17,
       "series_id": "T10Y2Y"
     },
-    "observed_at_utc": "2026-12-16T07:56:48Z",
+    "observed_at_utc": "2026-12-16T18:49:02Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
     "summary": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.17, change +0.03",
     "title": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.17, change +0.03",
     "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+  },
+  {
+    "classes": [
+      "macro_vector"
+    ],
+    "classification": {
+      "defensive_decay": 0.0,
+      "dust_cloud": 0.0,
+      "geo_vector": 0.0,
+      "macro_vector": 0.2400000000000002,
+      "ridge_reach": 0.0
+    },
+    "entity": "BAMLH0A0HYM2",
+    "entity_name": "ICE BofA US High Yield Option-Adjusted Spread",
+    "event_time_utc": "2026-12-15T00:00:00Z",
+    "id": "bf4b61f2f406f3e34f29ca81",
+    "metadata": {
+      "delta": 0.06000000000000005,
+      "latest": 3.91,
+      "series_id": "BAMLH0A0HYM2"
+    },
+    "observed_at_utc": "2026-12-16T18:49:02Z",
+    "sector": "macro",
+    "source": "FRED",
+    "source_type": "macro_series",
+    "summary": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.91, change +0.06",
+    "title": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.91, change +0.06",
+    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   },
   {
     "classes": [],
@@ -45,7 +73,7 @@
       "latest": 4.14,
       "series_id": "DFF"
     },
-    "observed_at_utc": "2026-12-16T07:56:48Z",
+    "observed_at_utc": "2026-12-16T18:49:02Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
@@ -73,7 +101,7 @@
       "latest": 4.86,
       "series_id": "DGS10"
     },
-    "observed_at_utc": "2026-12-16T07:56:48Z",
+    "observed_at_utc": "2026-12-16T18:49:02Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
@@ -89,52 +117,24 @@
       "defensive_decay": 0.0,
       "dust_cloud": 0.0,
       "geo_vector": 0.0,
-      "macro_vector": 0.20000000000000107,
-      "ridge_reach": 0.0
-    },
-    "entity": "BAMLH0A0HYM2",
-    "entity_name": "ICE BofA US High Yield Option-Adjusted Spread",
-    "event_time_utc": "2026-12-14T00:00:00Z",
-    "id": "d25469a39a51936487014c86",
-    "metadata": {
-      "delta": 0.050000000000000266,
-      "latest": 3.85,
-      "series_id": "BAMLH0A0HYM2"
-    },
-    "observed_at_utc": "2026-12-16T07:56:48Z",
-    "sector": "macro",
-    "source": "FRED",
-    "source_type": "macro_series",
-    "summary": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.85, change +0.05",
-    "title": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.85, change +0.05",
-    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-  },
-  {
-    "classes": [
-      "macro_vector"
-    ],
-    "classification": {
-      "defensive_decay": 0.0,
-      "dust_cloud": 0.0,
-      "geo_vector": 0.0,
-      "macro_vector": 0.0040000000000000036,
+      "macro_vector": 0.016000000000000014,
       "ridge_reach": 0.0
     },
     "entity": "NFCI",
     "entity_name": "Chicago Fed National Financial Conditions Index",
-    "event_time_utc": "2026-12-04T00:00:00Z",
-    "id": "72cab679220c6ebeca4a7295",
+    "event_time_utc": "2026-12-11T00:00:00Z",
+    "id": "79a8d4253540fa440c1b27b7",
     "metadata": {
-      "delta": 0.0010000000000000009,
-      "latest": -0.422,
+      "delta": -0.0040000000000000036,
+      "latest": -0.433,
       "series_id": "NFCI"
     },
-    "observed_at_utc": "2026-12-16T07:56:48Z",
+    "observed_at_utc": "2026-12-16T18:49:02Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
-    "summary": "NFCI Chicago Fed National Financial Conditions Index latest -0.422, change +0.001",
-    "title": "NFCI Chicago Fed National Financial Conditions Index latest -0.422, change +0.001",
+    "summary": "NFCI Chicago Fed National Financial Conditions Index latest -0.433, change -0.004",
+    "title": "NFCI Chicago Fed National Financial Conditions Index latest -0.433, change -0.004",
     "url": "https://fred.stlouisfed.org/series/NFCI"
   }
 ]
