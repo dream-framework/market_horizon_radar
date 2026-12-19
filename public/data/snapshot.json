@@ -151,7 +151,7 @@
       "source": "FRED"
     },
     {
-      "observations": 290,
+      "observations": 289,
       "ok": true,
       "series": "BAMLH0A0HYM2",
       "source": "FRED"
@@ -163,13 +163,13 @@
       "source": "FRED"
     }
   ],
-  "generated_at_utc": "2026-12-18T21:01:33Z",
+  "generated_at_utc": "2026-12-19T00:19:49Z",
   "model_name": "market_horizon_radar_live_only_v2",
   "narrative": {
     "english": [
       "Current phase is WARMUP (insufficient_live_corporate_evidence) with gated probability n/a and raw ungated pressure n/a. Confidence: 20.0%. Baseline status: insufficient_live_evidence.",
       "Gate active: sync evidence 0 < required 4; corporate deformation evidence 0 < required 3; dust and defensive decay are both zero.",
-      "Raw ridge/dust balance: dust=0.00, decay=0.00, reach=0.00, geo=0.00, macro=1.02, sync=0.00."
+      "Raw ridge/dust balance: dust=0.00, decay=0.00, reach=0.00, geo=0.00, macro=1.14, sync=0.00."
     ],
     "math": {
       "formula": "p = sigmoid(b0 + 0.90*dust_z + 0.70*decay_z + 0.55*sync_z + 0.35*geo_z + 0.30*macro_z - 0.50*reach_z)",
@@ -181,7 +181,7 @@
         "evidence_count": 5.0,
         "geo_vector": 0.0,
         "macro_evidence_count": 5.0,
-        "macro_vector": 1.016,
+        "macro_vector": 1.136,
         "ridge_reach": 0.0,
         "sync": 0.0,
         "sync_evidence_count": 0.0
@@ -190,7 +190,7 @@
         "defensive_decay": -0.1507,
         "dust_cloud": -0.2295,
         "geo_vector": 0.0,
-        "macro_vector": 1.6528,
+        "macro_vector": 2.0452,
         "ridge_reach": 0.0,
         "sync": -0.2401
       }
@@ -206,7 +206,7 @@
     ],
     "history_points": 720,
     "history_rows_available": 720,
-    "linear_score": -0.2982,
+    "linear_score": -0.1805,
     "phase": "WARMUP",
     "phase_label": "insufficient_live_corporate_evidence",
     "probability": null,
@@ -217,18 +217,18 @@
       "evidence_count": 5.0,
       "geo_vector": 0.0,
       "macro_evidence_count": 5.0,
-      "macro_vector": 1.016,
+      "macro_vector": 1.136,
       "ridge_reach": 0.0,
       "sync": 0.0,
       "sync_evidence_count": 0.0
     },
     "raw_probability": null,
-    "raw_probability_probe": 0.426,
+    "raw_probability_probe": 0.455,
     "z_indices": {
       "defensive_decay": -0.1507,
       "dust_cloud": -0.2295,
       "geo_vector": 0.0,
-      "macro_vector": 1.6528,
+      "macro_vector": 2.0452,
       "ridge_reach": 0.0,
       "sync": -0.2401
     }
@@ -251,25 +251,79 @@
         "defensive_decay": 0.0,
         "dust_cloud": 0.0,
         "geo_vector": 0.0,
-        "macro_vector": 0.040000000000000036,
+        "macro_vector": 0.039999999999999925,
         "ridge_reach": 0.0
       },
       "entity": "T10Y2Y",
       "entity_name": "10-Year Minus 2-Year Treasury Spread",
-      "event_time_utc": "2026-12-17T00:00:00Z",
-      "id": "32b971c9f10a705447b0180b",
+      "event_time_utc": "2026-12-18T00:00:00Z",
+      "id": "34b50f3cfd92db798ac16e0f",
       "metadata": {
-        "delta": -0.010000000000000009,
-        "latest": 0.18,
+        "delta": -0.009999999999999981,
+        "latest": 0.17,
         "series_id": "T10Y2Y"
       },
-      "observed_at_utc": "2026-12-18T21:01:33Z",
+      "observed_at_utc": "2026-12-19T00:19:49Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
-      "summary": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.18, change -0.01",
-      "title": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.18, change -0.01",
+      "summary": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.17, change -0.01",
+      "title": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.17, change -0.01",
       "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+      "classes": [],
+      "classification": {
+        "defensive_decay": 0.0,
+        "dust_cloud": 0.0,
+        "geo_vector": 0.0,
+        "macro_vector": 0.0,
+        "ridge_reach": 0.0
+      },
+      "entity": "DFF",
+      "entity_name": "Effective Federal Funds Rate",
+      "event_time_utc": "2026-12-17T00:00:00Z",
+      "id": "91408a90a8f53a479bd63e01",
+      "metadata": {
+        "delta": 0.0,
+        "latest": 4.14,
+        "series_id": "DFF"
+      },
+      "observed_at_utc": "2026-12-19T00:19:49Z",
+      "sector": "macro",
+      "source": "FRED",
+      "source_type": "macro_series",
+      "summary": "DFF Effective Federal Funds Rate latest 4.14, change +0",
+      "title": "DFF Effective Federal Funds Rate latest 4.14, change +0",
+      "url": "https://fred.stlouisfed.org/series/DFF"
+    },
+    {
+      "classes": [
+        "macro_vector"
+      ],
+      "classification": {
+        "defensive_decay": 0.0,
+        "dust_cloud": 0.0,
+        "geo_vector": 0.0,
+        "macro_vector": 0.35999999999999943,
+        "ridge_reach": 0.0
+      },
+      "entity": "DGS10",
+      "entity_name": "10-Year Treasury Constant Maturity Rate",
+      "event_time_utc": "2026-12-17T00:00:00Z",
+      "id": "b3aa9246e2047c3745cf4db5",
+      "metadata": {
+        "delta": 0.08999999999999986,
+        "latest": 4.99,
+        "series_id": "DGS10"
+      },
+      "observed_at_utc": "2026-12-19T00:19:49Z",
+      "sector": "macro",
+      "source": "FRED",
+      "source_type": "macro_series",
+      "summary": "DGS10 10-Year Treasury Constant Maturity Rate latest 4.99, change +0.09",
+      "title": "DGS10 10-Year Treasury Constant Maturity Rate latest 4.99, change +0.09",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
       "classes": [
@@ -291,67 +345,13 @@
         "latest": 3.71,
         "series_id": "BAMLH0A0HYM2"
       },
-      "observed_at_utc": "2026-12-18T21:01:33Z",
+      "observed_at_utc": "2026-12-19T00:19:49Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
       "summary": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.71, change -0.18",
       "title": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.71, change -0.18",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-    },
-    {
-      "classes": [],
-      "classification": {
-        "defensive_decay": 0.0,
-        "dust_cloud": 0.0,
-        "geo_vector": 0.0,
-        "macro_vector": 0.0,
-        "ridge_reach": 0.0
-      },
-      "entity": "DFF",
-      "entity_name": "Effective Federal Funds Rate",
-      "event_time_utc": "2026-12-16T00:00:00Z",
-      "id": "a8a1c476fada219cac1591a9",
-      "metadata": {
-        "delta": 0.0,
-        "latest": 4.14,
-        "series_id": "DFF"
-      },
-      "observed_at_utc": "2026-12-18T21:01:33Z",
-      "sector": "macro",
-      "source": "FRED",
-      "source_type": "macro_series",
-      "summary": "DFF Effective Federal Funds Rate latest 4.14, change +0",
-      "title": "DFF Effective Federal Funds Rate latest 4.14, change +0",
-      "url": "https://fred.stlouisfed.org/series/DFF"
-    },
-    {
-      "classes": [
-        "macro_vector"
-      ],
-      "classification": {
-        "defensive_decay": 0.0,
-        "dust_cloud": 0.0,
-        "geo_vector": 0.0,
-        "macro_vector": 0.240000000000002,
-        "ridge_reach": 0.0
-      },
-      "entity": "DGS10",
-      "entity_name": "10-Year Treasury Constant Maturity Rate",
-      "event_time_utc": "2026-12-16T00:00:00Z",
-      "id": "1d4da62519a24b8312fb4824",
-      "metadata": {
-        "delta": 0.0600000000000005,
-        "latest": 4.9,
-        "series_id": "DGS10"
-      },
-      "observed_at_utc": "2026-12-18T21:01:33Z",
-      "sector": "macro",
-      "source": "FRED",
-      "source_type": "macro_series",
-      "summary": "DGS10 10-Year Treasury Constant Maturity Rate latest 4.9, change +0.06",
-      "title": "DGS10 10-Year Treasury Constant Maturity Rate latest 4.9, change +0.06",
-      "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
       "classes": [
@@ -373,7 +373,7 @@
         "latest": -0.433,
         "series_id": "NFCI"
       },
-      "observed_at_utc": "2026-12-18T21:01:33Z",
+      "observed_at_utc": "2026-12-19T00:19:49Z",
       "sector": "macro",
       "source": "FRED",
       "source_type": "macro_series",
