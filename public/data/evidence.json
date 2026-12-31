@@ -7,25 +7,79 @@
       "defensive_decay": 0.0,
       "dust_cloud": 0.0,
       "geo_vector": 0.0,
-      "macro_vector": 0.12,
+      "macro_vector": 0.040000000000000036,
       "ridge_reach": 0.0
     },
     "entity": "T10Y2Y",
     "entity_name": "10-Year Minus 2-Year Treasury Spread",
-    "event_time_utc": "2026-12-29T00:00:00Z",
-    "id": "ec2cffc443aa156a8704e0fb",
+    "event_time_utc": "2026-12-30T00:00:00Z",
+    "id": "47de6d399cf79f947e9a59b0",
     "metadata": {
-      "delta": 0.03,
-      "latest": 0.22,
+      "delta": 0.010000000000000009,
+      "latest": 0.23,
       "series_id": "T10Y2Y"
     },
-    "observed_at_utc": "2026-12-30T19:21:32Z",
+    "observed_at_utc": "2026-12-31T00:57:49Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
-    "summary": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.22, change +0.03",
-    "title": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.22, change +0.03",
+    "summary": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.23, change +0.01",
+    "title": "T10Y2Y 10-Year Minus 2-Year Treasury Spread latest 0.23, change +0.01",
     "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+  },
+  {
+    "classes": [],
+    "classification": {
+      "defensive_decay": 0.0,
+      "dust_cloud": 0.0,
+      "geo_vector": 0.0,
+      "macro_vector": 0.0,
+      "ridge_reach": 0.0
+    },
+    "entity": "DFF",
+    "entity_name": "Effective Federal Funds Rate",
+    "event_time_utc": "2026-12-29T00:00:00Z",
+    "id": "16b623a205812c9ecb35ec8e",
+    "metadata": {
+      "delta": 0.0,
+      "latest": 4.14,
+      "series_id": "DFF"
+    },
+    "observed_at_utc": "2026-12-31T00:57:49Z",
+    "sector": "macro",
+    "source": "FRED",
+    "source_type": "macro_series",
+    "summary": "DFF Effective Federal Funds Rate latest 4.14, change +0",
+    "title": "DFF Effective Federal Funds Rate latest 4.14, change +0",
+    "url": "https://fred.stlouisfed.org/series/DFF"
+  },
+  {
+    "classes": [
+      "macro_vector"
+    ],
+    "classification": {
+      "defensive_decay": 0.0,
+      "dust_cloud": 0.0,
+      "geo_vector": 0.0,
+      "macro_vector": 0.120000000000001,
+      "ridge_reach": 0.0
+    },
+    "entity": "DGS10",
+    "entity_name": "10-Year Treasury Constant Maturity Rate",
+    "event_time_utc": "2026-12-29T00:00:00Z",
+    "id": "a0c2d0d2d2ffb1a384f9901f",
+    "metadata": {
+      "delta": 0.03000000000000025,
+      "latest": 5.07,
+      "series_id": "DGS10"
+    },
+    "observed_at_utc": "2026-12-31T00:57:49Z",
+    "sector": "macro",
+    "source": "FRED",
+    "source_type": "macro_series",
+    "summary": "DGS10 10-Year Treasury Constant Maturity Rate latest 5.07, change +0.03",
+    "title": "DGS10 10-Year Treasury Constant Maturity Rate latest 5.07, change +0.03",
+    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
   {
     "classes": [
@@ -47,65 +101,13 @@
       "latest": 3.51,
       "series_id": "BAMLH0A0HYM2"
     },
-    "observed_at_utc": "2026-12-30T19:21:32Z",
+    "observed_at_utc": "2026-12-31T00:57:49Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
     "summary": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.51, change -0.01",
     "title": "BAMLH0A0HYM2 ICE BofA US High Yield Option-Adjusted Spread latest 3.51, change -0.01",
     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-  },
-  {
-    "classes": [],
-    "classification": {
-      "defensive_decay": 0.0,
-      "dust_cloud": 0.0,
-      "geo_vector": 0.0,
-      "macro_vector": 0.0,
-      "ridge_reach": 0.0
-    },
-    "entity": "DFF",
-    "entity_name": "Effective Federal Funds Rate",
-    "event_time_utc": "2026-12-28T00:00:00Z",
-    "id": "06563616d9fec2b02acb0593",
-    "metadata": {
-      "delta": 0.0,
-      "latest": 4.14,
-      "series_id": "DFF"
-    },
-    "observed_at_utc": "2026-12-30T19:21:32Z",
-    "sector": "macro",
-    "source": "FRED",
-    "source_type": "macro_series",
-    "summary": "DFF Effective Federal Funds Rate latest 4.14, change +0",
-    "title": "DFF Effective Federal Funds Rate latest 4.14, change +0",
-    "url": "https://fred.stlouisfed.org/series/DFF"
-  },
-  {
-    "classes": [],
-    "classification": {
-      "defensive_decay": 0.0,
-      "dust_cloud": 0.0,
-      "geo_vector": 0.0,
-      "macro_vector": 0.0,
-      "ridge_reach": 0.0
-    },
-    "entity": "DGS10",
-    "entity_name": "10-Year Treasury Constant Maturity Rate",
-    "event_time_utc": "2026-12-28T00:00:00Z",
-    "id": "79e7b6712715613adc15634e",
-    "metadata": {
-      "delta": 0.0,
-      "latest": 5.04,
-      "series_id": "DGS10"
-    },
-    "observed_at_utc": "2026-12-30T19:21:32Z",
-    "sector": "macro",
-    "source": "FRED",
-    "source_type": "macro_series",
-    "summary": "DGS10 10-Year Treasury Constant Maturity Rate latest 5.04, change +0",
-    "title": "DGS10 10-Year Treasury Constant Maturity Rate latest 5.04, change +0",
-    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
   {
     "classes": [
@@ -127,7 +129,7 @@
       "latest": -0.458,
       "series_id": "NFCI"
     },
-    "observed_at_utc": "2026-12-30T19:21:32Z",
+    "observed_at_utc": "2026-12-31T00:57:49Z",
     "sector": "macro",
     "source": "FRED",
     "source_type": "macro_series",
